@@ -8,8 +8,8 @@ import sys
 IMAGE_PATH = "vaishnavi.jpg"
 OUTPUT_PATH = "eye_animation.mp4"
 
-WIDTH = 960
-HEIGHT = 540
+WIDTH = 540
+HEIGHT = 960
 FPS = 30
 DURATION = 8
 DOT_SPACING = 8
